@@ -6,6 +6,8 @@ After recieving the task to develop an Open Source project of any type we immedi
 
 ### Choosing a game engine
 One of the first obstacle was to choose a relevant Open Source game engine to develop our game. The problem here was that most of the Open Source game engines were lackluster in depth and compatability, some where rather buggy so we ended up with choosing the Unity game engine.
+One of the open source engines we tried was GoDotEnginge. We tried to give it a fair chance by installing and setting things up, however we found out pretty quickly that the software lacked many important functionalities and would occasionally crash when important various resources. 
+Unity is one of the most popular softwares for development which also makes it alot easier for us to find relevant tutorials and backing from the community. 
 
 ### License
 Unity is not a Open Source software but we figured we could use the MIT license to counteract this problem.
