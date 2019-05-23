@@ -2,6 +2,8 @@ Welcome to the game making project: **Synergy A Tower Defense Game** - the open-
 
 This wikis main purpose is to be a source for **developers** working on or contributing to the game making project. We recommend you start with reading the about page of this wiki if you are new to the project.
 
+This game is made under the the [MIT license](https://opensource.org/licenses/MIT)
+
 # Quick navigation
 
 | About The Project | How To Get Started | How To Contribute | 
