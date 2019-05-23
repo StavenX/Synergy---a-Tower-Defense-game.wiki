@@ -1,7 +1,7 @@
 | [Home][home] | [![]()][home] |
 | --- | --- |
 | [About The Project][about] | [![](https://raw.githubusercontent.com/wiki/snowplow/snowplow/images/help.png)][about]|
-| [How To Get Started][tools] | [![](https://raw.githubusercontent.com/wiki/snowplow/snowplow/images/tools.png)][tools] | 
+| [Get Started][tools] | [![](https://raw.githubusercontent.com/wiki/snowplow/snowplow/images/tools.png)][tools] | 
 | [How To Contribute][contribute] | [![](https://raw.githubusercontent.com/wiki/snowplow/snowplow/images/users.png)][contribute] |
 | [Analysis][analysis] | ![[]()][analysis] |
 | [Game mechanics][mechanics] | ![[]()][mechanics] |
