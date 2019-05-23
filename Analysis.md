@@ -6,6 +6,11 @@ After recieving the task to develop an Open Source project of any type we immedi
 
 ### Choosing a game engine
 One of the first obstacle was to choose a relevant Open Source game engine to develop our game. The problem here was that most of the Open Source game engines were lackluster in depth and compatability, some where rather buggy so we ended up with choosing the Unity game engine.
+
 ### License
 Unity is not a Open Source software but we figured we could use the MIT license to counteract this problem.
 The MIT License allows us to use the project for personal use, modification and distribution as long as we include the copyright notice and license in all substantial work.
+
+### Game genre
+We quickly devised that our game should be in 2D space. Creating a game in 3D space is many times harder so we ruled that out pretty quickly in the early development process. Choosing the genre however and whether or not to have a story-driven game or a gameplay-driven game. A story-driven game could be fun but not really in-line of what type of capabilites we have as creative authors rather than game developers. Therefore we chose to make a gameplay-driven game so we could focus on coding specific gameplay mechanics rather than emphasizing on story. 
+For our genre we chose the classic genre of tower defence. The tower defence genre is an ageless classic which still sees development today and we thought that we had a fair chance to create something meaningful in this specific genre. Its a pretty good pre-defined genre with many relevant examples with room for improvement and a way to differanciate from the other games. The genre introduces many different mechanics which could be used for different purposes such as income and expenses. 
