@@ -14,3 +14,5 @@ When you have successfully installed both Git and Unity, you may clone our proje
 the current project-version to your computer). Then, you can open the cloned project in Unity, and start 
 looking around. 
 If you find any issues you would like to raise awareness to, please make a new issue-thread in the project's Github page. 
+
+Contributions you make will be in the form of commits and pushes. If you haven't gotten push-access yet, please read the front-page of our project in order to figure out how to do so. Your changes will then be applied on the online-version, too. 
