@@ -2,11 +2,11 @@
 
 ## Pull requests
 
+
 ##  Issues
 ### Creating an issue
 - Include a title and a description where you describe as precise as possible what the issue is all about.
 - If you are creating an issue and intend to work on it, you may assign yourself to the issue on the creation page.
-
 ### Working on an issue
 - Send us a message if you see an issue that you would like to work on. This way we will not have multiple people working at the same issue at any given time.
 - If you have any additional information on an issue you can use the comment function to let us know.
@@ -14,9 +14,11 @@
 
 ## Coding conventions
 ### Layout conventions
-- Use four character indents (tab)
-- Only one declaration per line
-- Only one statement per line.
+- Use four character indents (tab).
+- Write only one declaration per line.
+- Write only one statement per line.
+### Commenting conventions
+- Place the comment on a separate line, not at the end of a line of code.
 
 ## Art
 - We are looking for three different types of sprites: towers, enemies and maps.
