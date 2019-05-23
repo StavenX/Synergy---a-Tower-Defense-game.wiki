@@ -9,6 +9,12 @@ One of the first obstacle was to choose a relevant Open Source game engine to de
 One of the open source engines we tried was GoDotEnginge. We tried to give it a fair chance by installing and setting things up, however we found out pretty quickly that the software lacked many important functionalities and would occasionally crash when importing various resources. 
 Unity is one of the most popular softwares for development which also makes it alot easier for us to find relevant tutorials and backing from the community. 
 
+### Relevance
+Why are we doing this?
+In Norway, getting a job as a game-developer is very hard. While getting a job like this is hard, it is even harder to get proper funding and make a living from a job like game-development. 
+While we are newbies at the process, we wanted to try to make a platform where others that enjoy games can contribute to, in order to get a feel of how game-development could feel like. The goal of this is to make people realise that game-development is very fun, and to get even more people interested in it than before. 
+If more people started pursuing this field, the government would have no choice but to give more funding to the field itself. 
+
 ### License
 Unity is not a Open Source software but we figured we could use the MIT license to counteract this problem.
 The MIT License allows us to use the project for personal use, modification and distribution as long as we include the copyright notice and license in all substantial work.
