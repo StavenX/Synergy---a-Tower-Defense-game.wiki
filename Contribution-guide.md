@@ -12,11 +12,15 @@
 - If you have any additional information on an issue you can use the comment function to let us know.
 - Close the issue after it has been solved.
 
-## Coding guidlines
-### Naming conventions
+## Coding conventions
+### Layout conventions
+- Use four character indents (tab)
+- Only one declaration per line
+- Only one statement per line.
 
 ## Art
 - We are looking for three different types of sprites: towers, enemies and maps.
 - Enemies will have the theme of "monsters" while towers and maps does not have any specific theme.
 - The sprites have to be in a pixel art style. Refer to [this link](https://en.wikipedia.org/wiki/Pixel_art) if you are unsure what pixel art style is.
-- Fell free to contact us if you have any questions regarding the art.
+- When you are done you may send the image to us. We will review it and potentially add it to the game.
+- Feel free to contact us if you have any questions regarding the art.
