@@ -5,12 +5,12 @@ In a tower defense game, enemies will spawn in one location and will move toward
 
 ### Placing towers  
 A tower must be selected from the sidebar on the right. Assuming one has enough gold, one can then click on any of the valid tower spots on the map.  
-<img src="https://i.imgur.com/JoqX7zX.gif" alt="Example of placing a tower" height="256px">
+<img src="https://github.com/StavenX/Synergy---a-Tower-Defense-game/blob/master/img/place-tower.gif" alt="Example of placing a tower" height="256px">
 
 
 ### Upgrading towers  
 Some towers have the option to be upgraded. This can be done by simply clicking on the tower one wish to upgrade, assuming you have enough gold. An upgraded tower will have some of their stats boosted, such as attack speed, attack damage or attack range, in addition to having a different visual.  
-<img src="https://i.imgur.com/1qjbbnZ.gif" alt="Example of upgrading towers" height="256px">
+<img src="https://github.com/StavenX/Synergy---a-Tower-Defense-game/blob/master/img/upgrade-tower.gif" alt="Example of upgrading towers" height="256px">
 
 
 ### The waves
