@@ -1,10 +1,10 @@
-| [Home][home] | [![]()][home] |
+| [Home][home] | [<img src="https://github.com/StavenX/Synergy---a-Tower-Defense-game/blob/master/img/home.png" height="64px">][home] |
 | --- | --- |
-| [About The Project][about] | [![](https://raw.githubusercontent.com/wiki/snowplow/snowplow/images/help.png)][about]|
-| [Get Started][tools] | [![](https://raw.githubusercontent.com/wiki/snowplow/snowplow/images/tools.png)][tools] | 
-| [How To Contribute][contribute] | [![](https://raw.githubusercontent.com/wiki/snowplow/snowplow/images/users.png)][contribute] |
-| [Analysis][analysis] | ![[]()][analysis] |
-| [Game mechanics][mechanics] | ![[]()][mechanics] |
+| [About The Project][about] | [<img src="https://github.com/StavenX/Synergy---a-Tower-Defense-game/blob/master/img/question-mark.png" height="64px">][about]|
+| [Get Started][tools] | [<img src="https://github.com/StavenX/Synergy---a-Tower-Defense-game/blob/master/img/wrench.png" height="64px">][tools] | 
+| [How To Contribute][contribute] | [<img src="https://github.com/StavenX/Synergy---a-Tower-Defense-game/blob/master/img/people.png" height="64px">][contribute] |
+| [Analysis][analysis] | [<img src="https://github.com/StavenX/Synergy---a-Tower-Defense-game/blob/master/img/magnifying-glass.png" height="64px">][analysis] |
+| [Game mechanics][mechanics] | [<img src="https://github.com/StavenX/Synergy---a-Tower-Defense-game/blob/master/img/gear.png" height="64px">][mechanics] |
 
 [home]: https://github.com/StavenX/Synergy---a-Tower-Defense-game/wiki/
 [about]: https://github.com/StavenX/Synergy---a-Tower-Defense-game/wiki/About-Synergy---a-Tower-Defense-game
