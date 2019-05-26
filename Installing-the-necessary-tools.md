@@ -1,18 +1,18 @@
 ## 1: Unity
-First you'll need to have Unity installed. 
-<https://store.unity.com/download?ref=personal>
+First you'll need to have Unity installed. Unity can be downloaded here: <https://store.unity.com/download?ref=personal>.
 
 ## 2: GIT
-You will also need GIT, which you can download from: <https://git-scm.com/>
+You will also need GIT, which you can download from: <https://git-scm.com/>. For any toubles related to git usage, please refer to [the git documentation](https://git-scm.com/docs).  
 
-I would also suggest some git-client with a GUI, this is usually a good choice for 
-those that haven't used version-control that much. 
-One suggestion is GitKraken, which you can get from here: <https://www.gitkraken.com/>
+We suggest using a git client with a GUI, this is usually a good choice for 
+those that haven't used version control that much. 
+One suggestion is GitKraken, which you can get from here: <https://www.gitkraken.com/>.
 
 ## 3: Cloning the project
 When you have successfully installed both Git and Unity, you may clone our project (which basically downloads
-the current project-version to your computer). Then, you can open the cloned project in Unity, and start 
+the current project-version to your computer). Cloning the project can be done by running  
+`git clone https://github.com/StavenX/Synergy---a-Tower-Defense-game.git` in a terminal, or by using the interface in a client like GitKraken. Then, you can open the cloned project in Unity, and start 
 looking around. 
-If you find any issues you would like to raise awareness to, please make a new issue-thread in the project's Github page. 
+If you find any issues you would like to raise awareness to, please [raise a new issue](https://github.com/StavenX/Synergy---a-Tower-Defense-game/issues) on the project's Github page. 
 
-Contributions you make will be in the form of commits and pushes. If you haven't gotten push-access yet, please read the front-page of our project in order to figure out how to do so. Your changes will then be applied on the online-version, too. 
+Contributions you make will be in the form of commits and pushes. If you haven't gotten push access yet, please read [the front page](https://github.com/StavenX/Synergy---a-Tower-Defense-game#readme) of our project in order to figure out how to do so. Your changes will then be applied on the online version, too. 
