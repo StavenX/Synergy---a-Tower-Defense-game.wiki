@@ -1,10 +1,10 @@
-| [Home][home] | [<img src="https://github.com/StavenX/Synergy---a-Tower-Defense-game/blob/master/img/home.png" height="64px" width="64px">][home] |
+| [Home][home] | [<img src="https://github.com/StavenX/Synergy---a-Tower-Defense-game/blob/master/img/home.png" width="64px">][home] |
 | --- | --- |
-| [About The Project][about] | [<img src="https://github.com/StavenX/Synergy---a-Tower-Defense-game/blob/master/img/question-mark.png" height="64px" width="64px">][about]|
-| [Get Started][tools] | [<img src="https://github.com/StavenX/Synergy---a-Tower-Defense-game/blob/master/img/wrench.png" height="64px" width="64px">][tools] | 
-| [How To Contribute][contribute] | [<img src="https://github.com/StavenX/Synergy---a-Tower-Defense-game/blob/master/img/people.png" height="64px" width="64px">][contribute] |
-| [Analysis][analysis] | [<img src="https://github.com/StavenX/Synergy---a-Tower-Defense-game/blob/master/img/magnifying-glass.png" height="64px" width="64px">][analysis] |
-| [Game mechanics][mechanics] | [<img src="https://github.com/StavenX/Synergy---a-Tower-Defense-game/blob/master/img/gear.png" height="64px" width="64px">][mechanics] |
+| [About The Project][about] | [<img src="https://github.com/StavenX/Synergy---a-Tower-Defense-game/blob/master/img/question-mark.png" width="64px">][about]|
+| [Get Started][tools] | [<img src="https://github.com/StavenX/Synergy---a-Tower-Defense-game/blob/master/img/wrench.png" width="64px">][tools] | 
+| [How To Contribute][contribute] | [<img src="https://github.com/StavenX/Synergy---a-Tower-Defense-game/blob/master/img/people.png" width="64px">][contribute] |
+| [Analysis][analysis] | [<img src="https://github.com/StavenX/Synergy---a-Tower-Defense-game/blob/master/img/magnifying-glass.png" width="64px">][analysis] |
+| [Game mechanics][mechanics] | [<img src="https://github.com/StavenX/Synergy---a-Tower-Defense-game/blob/master/img/gear.png" width="64px">][mechanics] |
 
 [home]: https://github.com/StavenX/Synergy---a-Tower-Defense-game/wiki/
 [about]: https://github.com/StavenX/Synergy---a-Tower-Defense-game/wiki/About-Synergy---a-Tower-Defense-game
