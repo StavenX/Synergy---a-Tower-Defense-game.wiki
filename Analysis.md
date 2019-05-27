@@ -9,6 +9,9 @@ One of the first obstacle was to choose a relevant Open Source game engine to de
 One of the open source engines we tried was GoDotEnginge. We tried to give it a fair chance by installing and setting things up, however we found out pretty quickly that the software lacked many important functionalities and would occasionally crash when importing various resources. 
 Unity is one of the most popular softwares for development which also makes it alot easier for us to find relevant tutorials and backing from the community. 
 
+### Choice of version control  
+Before getting started with the project, it was important to choose a system for version control. The most obvious choice was Git, as it's a system we are familiar with through previous courses at the university, and we know most of the important syntax already. As for the Git platform, we chose GitHub, as it is probably the most popular Git platform by far, and we are already familiar with it. Other viable options like BitBucket and GitLab exists, and after Microsoft acquired GitHub last year (2018), they might be even more attractive than before, as some believe GitHub won't be able remain as independent anymore. [source] It is worth considering, but we do not think this will have any effect on our project, and has therefore decided to stick with GitHub.
+
 ### Relevance
 Why are we doing this?
 In Norway, getting a job as a game-developer is very hard. While getting a job like this is hard, it is even harder to get proper funding and make a living from a job like game-development. 
