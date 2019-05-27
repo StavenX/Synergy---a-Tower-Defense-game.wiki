@@ -1,12 +1,18 @@
 ## 1: Unity
-First you'll need to have Unity installed. Unity can be downloaded here: <https://store.unity.com/download?ref=personal>.
+First you'll need to have Unity installed. Unity can be downloaded here: <https://store.unity.com/download?ref=personal>.  
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Unity_Technologies_logo.svg/2000px-Unity_Technologies_logo.svg.png" alt="Unity logo" height="100px">
 
 ## 2: GIT
 You will also need GIT, which you can download from: <https://git-scm.com/>. For any toubles related to git usage, please refer to [the git documentation](https://git-scm.com/docs).  
 
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Git-logo.svg/1280px-Git-logo.svg.png" alt="Git logo" height="100px">  
+
 We suggest using a git client with a GUI, this is usually a good choice for 
 those that haven't used version control that much. 
-One suggestion is GitKraken, which you can get from here: <https://www.gitkraken.com/>.
+One suggestion is GitKraken, which you can get from here: <https://www.gitkraken.com/>.  
+
+<img src="https://www.gitkraken.com/downloads/brand-assets/gitkraken-logo-dark-hz.png" alt="GitKraken logo" height="100px">
 
 ## 3: Cloning the project
 When you have successfully installed both Git and Unity, you may clone our project (which basically downloads
