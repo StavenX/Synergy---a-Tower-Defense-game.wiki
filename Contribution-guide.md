@@ -1,5 +1,5 @@
 # Contribution guide
-Thank you for considering contributing to Synergy, a tower defense game. By following our contribution guidelines we will have a more aligned, easier and efficient development process. We are mainly looking for coders and artists, but we are open to new ideas. Below you will find what you need to know to contribute. Contact us on if you have any specific 
+Thank you for considering contributing to Synergy, a tower defense game. By following our contribution guidelines we will have a more aligned, easier and efficient development process. We are mainly looking for coders and artists, but we are open to new ideas. Below you will find what you need to know to contribute. Contact us on if you have any specific questions.
 
 ## Suggestions
 If you have a particular roadmap, goals, or development philosophy that you think would be fitting, send us a message. Keep in mind that the purpose of this project is to serve as a template and guide for future game developers. It will mostly be directed toward creating a tower defense game, but may serve as a template for other games as well. Suggestions should be aligned with this philosophy.
