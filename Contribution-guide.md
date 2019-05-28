@@ -1,13 +1,13 @@
 # Contribution guide
 
 ## Contributing code
-- Fork the project and clone it locally.
-- Create an upstream remote and sync your local copy before you branch.
-- Branch for each separate piece of work.
-- Do the work, write good commit messages, and read the CONTRIBUTING file if there is one.
-- Push to your origin repository.
-- Create a new PR in GitHub.
-- Respond to any code review feedback.
+1. Fork the project and clone it locally.
+2. Create an upstream remote and sync your local copy before you branch.
+3. Branch for each separate piece of work.
+4. Read the contribution guide, do the coding and write a descriptive commit message.
+5. Push to your origin repository.
+6. Create a new pull request.
+7. Respond to any code review feedback.
 
 ##  Issues
 ### Creating an issue
