@@ -29,6 +29,7 @@
 ## Art
 - We are looking for three different types of sprites: towers, enemies and maps.
 - Enemies will have the theme of "monsters" while towers and maps does not have any specific theme.
-- The sprites have to be in a pixel art style. Refer to [this link](https://en.wikipedia.org/wiki/Pixel_art) if you are unsure what pixel art style is.
+- The sprites have to be in a pixel art style. Below is an example of a sprite from the game. Refer to [this link](https://en.wikipedia.org/wiki/Pixel_art) if you are still unsure what pixel art style is.
+![](https://cdn.discordapp.com/attachments/547403149388939288/547408813263683594/Spooky_boii_v2.png)
 - When you are done you may send the image to us. We will review it and potentially add it to the game.
 - Feel free to contact us if you have any questions regarding the art.
