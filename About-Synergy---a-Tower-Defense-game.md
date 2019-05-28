@@ -7,8 +7,6 @@ Synergy is meant to be a tool for people who want to develop a tower defense gam
 
 We also in addition want to offer support if needed so that potential users contact us if there is explanation or help needed.
 
-### Talk to us
-If you want to get in touch you can reach out to us with through the Email: edvin_myhren@hotmail.com
  
 
 
